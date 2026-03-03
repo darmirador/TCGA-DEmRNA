@@ -1,6 +1,5 @@
-Before running this script, please download the TCGA Pan-Cancer mRNA expression matrix:
+Before running this script, please download the TCGA Pan-Cancer mRNA expression matrix: EBPlusPlusAdjustPANCAN_IlluminaHiSeq_RNASeqV2.geneExp.tsv
 
-EBPlusPlusAdjustPANCAN_IlluminaHiSeq_RNASeqV2.geneExp.tsv
 Available from the GDC Pan-Cancer Atlas portal:
 https://gdc.cancer.gov/about-data/publications/pancanatlas
 
