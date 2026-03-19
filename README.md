@@ -18,3 +18,8 @@ by matching shared TCGA sample barcodes.
 For the purposes of differential mRNA (DEmRNA) analysis, the existing ENSG00000270195.1-output_[TCGA].csv files can be used 
 without modification. These files are employed solely for TCGA barcode cross-referencing and are not used for downstream expression 
 quantification or statistical testing.
+
+This code has been instrumental in acquiring data used in generating Figures 2d–e and S3 for the following publication:
+Mirador, D. A. R., Ferrer, J. L. M., Lin, K. D. H., & Garcia, R. L. (2026). Vape-Associated lncRNA Transcript 1 (VALT1) Amplifies 
+the Tumorigenic Effects of e-Cigarette Vapor in Lung Epithelial Cells. Non-Coding RNA, 12(2), 10. 
+https://doi.org/10.3390/ncrna12020010
